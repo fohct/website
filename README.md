@@ -20,7 +20,7 @@ A conversion-focused landing page template built with [EmDash](https://github.co
 ## Pages
 
 | Page | Route |
-|---|---|
+| --- | --- |
 | Homepage | `/` |
 | Pricing | `/pricing` |
 | Contact | `/contact` |
@@ -29,7 +29,7 @@ A conversion-focused landing page template built with [EmDash](https://github.co
 ## Screenshots
 
 | | Desktop | Mobile |
-|---|---|---|
+| --- | --- | --- |
 | Light | ![homepage light desktop](https://raw.githubusercontent.com/emdash-cms/emdash/main/assets/templates/marketing/latest/homepage-light-desktop.jpg) | ![homepage light mobile](https://raw.githubusercontent.com/emdash-cms/emdash/main/assets/templates/marketing/latest/homepage-light-mobile.jpg) |
 | Dark | ![homepage dark desktop](https://raw.githubusercontent.com/emdash-cms/emdash/main/assets/templates/marketing/latest/homepage-dark-desktop.jpg) | ![homepage dark mobile](https://raw.githubusercontent.com/emdash-cms/emdash/main/assets/templates/marketing/latest/homepage-dark-mobile.jpg) |
 
@@ -44,7 +44,6 @@ A conversion-focused landing page template built with [EmDash](https://github.co
 
 ```bash
 pnpm install
-pnpm bootstrap
 pnpm dev
 ```
 
